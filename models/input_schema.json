@@ -1,0 +1,139 @@
+{
+    "Age": {
+        "type": "numerical",
+        "min": 2.0,
+        "max": 100.0,
+        "default": 18.0,
+        "integer": true
+    },
+    "Daily_Usage_Hours": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 11.5,
+        "default": 5.0,
+        "integer": false
+    },
+    "Sleep_Hours": {
+        "type": "numerical",
+        "min": 3.0,
+        "max": 10.0,
+        "default": 6.5,
+        "integer": false
+    },
+    "Interllectual_Performance": {
+        "type": "numerical",
+        "min": 50.0,
+        "max": 100.0,
+        "default": 75.0,
+        "integer": true
+    },
+    "Social_Interactions": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 10.0,
+        "default": 5.0,
+        "integer": true
+    },
+    "Exercise_Hours": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 4.0,
+        "default": 1.0,
+        "integer": false
+    },
+    "Anxiety_Level": {
+        "type": "numerical",
+        "min": 1.0,
+        "max": 10.0,
+        "default": 6.0,
+        "integer": true
+    },
+    "Depression_Level": {
+        "type": "numerical",
+        "min": 1.0,
+        "max": 10.0,
+        "default": 5.0,
+        "integer": true
+    },
+    "Self_Esteem": {
+        "type": "numerical",
+        "min": 1.0,
+        "max": 10.0,
+        "default": 6.0,
+        "integer": true
+    },
+    "Screen_Time_Before_Bed": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 2.6,
+        "default": 1.0,
+        "integer": false
+    },
+    "Phone_Checks_Per_Day": {
+        "type": "numerical",
+        "min": 20.0,
+        "max": 150.0,
+        "default": 82.0,
+        "integer": true
+    },
+    "Apps_Used_Daily": {
+        "type": "numerical",
+        "min": 5.0,
+        "max": 20.0,
+        "default": 13.0,
+        "integer": true
+    },
+    "Time_on_Social_Media": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 5.0,
+        "default": 2.5,
+        "integer": false
+    },
+    "Time_on_Gaming": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 4.0,
+        "default": 1.5,
+        "integer": false
+    },
+    "Time_on_Education": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 3.0,
+        "default": 1.0,
+        "integer": false
+    },
+    "Family_Communication": {
+        "type": "numerical",
+        "min": 1.0,
+        "max": 10.0,
+        "default": 5.0,
+        "integer": true
+    },
+    "Weekend_Usage_Hours": {
+        "type": "numerical",
+        "min": 0.0,
+        "max": 14.0,
+        "default": 6.0,
+        "integer": false
+    },
+    "Gender": {
+        "type": "categorical",
+        "options": [
+            "Female",
+            "Male",
+            "Other"
+        ]
+    },
+    "Phone_Usage_Purpose": {
+        "type": "categorical",
+        "options": [
+            "Browsing",
+            "Education",
+            "Gaming",
+            "Other",
+            "Social Media"
+        ]
+    }
+}
